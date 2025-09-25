@@ -1,0 +1,42 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: none;
+}
+.container {
+    background-color: rgb(70, 68, 68);
+    /* height: 50%; */
+    width: 25%;
+    margin: auto;
+    border-radius: 6px;
+}
+.child{
+    /* margin: 2rem; */
+    text-align: center;
+}
+h2 {
+    color: white;
+    
+}
+h3{
+    color: limegreen;
+}
+span {
+    color: white;
+}
+.two {
+    text-align: center;
+}
+
+h4{
+    color: whitesmoke;
+}
+.btn {
+    background-color:rgb(131, 129, 129);
+    color: rgb(255, 255, 255);
+    height: 40px;
+    width: 70%;
+    border-radius: 4px;
+    text-align: center;
+    margin-top: 5px;
+}
